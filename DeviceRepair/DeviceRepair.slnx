@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DeviceRepair.Api/DeviceRepair.Api.csproj" />
+  <Project Path="DeviceRepair.Core/DeviceRepair.Core.csproj" />
+  <Project Path="DeviceRepair.Infrastructure/DeviceRepair.Infrastructure.csproj" />
+  <Project Path="DeviceRepair.Services/DeviceRepair.Services.csproj" />
+</Solution>
